@@ -1,8 +1,4 @@
-To finalize the architecture, you should merge the two versions. The first version provides the technical implementation details (Go/Next.js/Postgres), while the second provides the business logic and functional modules that judges love to see.
-
-Here is the "Master Design Document" for your Merchant Layer. This is the blueprint you can hand to your coding partners or use to structure your separate coding chat.
-
-Final Architecture: Merchant Layer (The Business Intelligence Hub)
+Merchant Layer (The Business Intelligence Hub)
 1. High-Level Architecture Pattern: The "Hybrid Control"
 This architecture follows a Hybrid Cloud/Local model to maximize both merchant control and user privacy.
 
